@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rectoría San José</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-contenedor">
+
+        <div class="logo">
+            <img src="imagenes/WhatsApp Image 2026-04-07 at 4.40.21 PM.jpeg" alt="Logo">
+            <h2>Rectoría San José</h2>
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#info">Información</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#contacto">Contacto</a>
+            <a href="biografia.html">Biografía</a>
+        </nav>
+        <button id="themeToggle" class="tema-toggle">Modo oscuro</button>
+
+    </div>
+</header>
+
+<section class="hero" id="inicio">
+    <h1>Bienvenidos a la Rectoría San José</h1>
+    <p>Comunidad católica dedicada a la fe, la liturgia y el servicio</p>
+    <p id="welcomeMessage" class="welcome"></p>
+    <p id="clock" class="clock"></p>
+</section>
+
+<section class="info" id="info">
+
+    <h2>Más información</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Horarios</h3>
+            <p>Martes y Miércoles: 6:00 PM.</p>
+            <p>Jueves: 7:00 AM y 6:00 PM. Exposición todo el día.</p>
+            <p>Viernes atención sin misa: 3:00 PM - 6:00 PM.</p>
+            <p>Sábados: 5:00 PM.</p>
+            <p>Domingos: 9:00 AM y 5:00 PM.</p>
+        </div>
+
+        <div class="card">
+            <a href="jufra.html" target="_blank" class="grupo-link">JUFRA</a>
+
+            <a href="monaguillos.html" target="_blank" class="grupo-link">Monaguillos</a>
+
+            <a href="catequistas.html" target="_blank" class="grupo-link">Catequistas</a>
+
+            <a href="grupo-de-liturgia.html" target="_blank" class="grupo-link">Grupo de liturgia</a>
+
+            <a href="ofs.html" target="_blank" class="grupo-link">OFS</a>
+
+        </div>
+
+        <div class="card">
+            <h3>Eventos</h3>
+            <p>Celebraciones y actividades religiosas.</p>
+            <p>Convivencia vocacional.</p>
+            <p>Visita de enfermos.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="noticias" id="noticias">
+
+    <h2>Noticias</h2>
+
+    <div class="grid">
+
+        <div class="item">
+            <h3>Actividad rectorial</h3>
+            <p>Subsidio litúrgico de oración por las vocaciones 2026.</p>
+        </div>
+
+        <div class="item">
+            <h3>Año jubilar franciscano</h3>
+            <p>Celebración de los 800 años del tránsito de San Francisco.</p>
+        </div>
+
+        <div class="item">
+            <h3>Grupo juvenil</h3>
+            <p>JUFRA San José reuniones domingos 3:00 PM.</p>
+        </div>
+
+        <div class="item">
+            <h3>Caridad</h3>
+            <p>Apoyo con víveres a los ancianos jueves 8:00 AM.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="sacramentos">
+
+    <h2>Sacramentos</h2>
+
+    <div class="sacramentos-grid">
+
+        <div class="sacramento">
+            <h3>Bautismo</h3>
+
+            <ul>
+                <li>Requisitos</li>
+                <li>Documentos</li>
+                <li>Horarios</li>
+            </ul>
+
+            <button onclick="abrirModal('bautismo')">
+                Ver información
+            </button>
+        </div>
+
+        <div class="sacramento">
+            <h3>Primera Comunión</h3>
+
+            <ul>
+                <li>Requisitos</li>
+                <li>Catequesis</li>
+                <li>Inscripciones</li>
+            </ul>
+
+            <button onclick="abrirModal('comunion')">
+                Ver información
+            </button>
+        </div>
+
+        <div class="sacramento">
+            <h3>Confirmación</h3>
+
+            <ul>
+                <li>Requisitos</li>
+                <li>Formación</li>
+                <li>Encuentros</li>
+            </ul>
+
+            <button onclick="abrirModal('confirmacion')">
+                Ver información
+            </button>
+        </div>
+
+        <div class="sacramento">
+            <h3>Matrimonio</h3>
+
+            <ul>
+                <li>Requisitos</li>
+                <li>Expediente</li>
+                <li>Charlas</li>
+            </ul>
+
+            <button onclick="abrirModal('matrimonio')">
+                Ver información
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contacto" id="contacto">
+
+    <h2>Comunícate con nosotros</h2>
+
+    <form id="formularioContacto">
+
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+
+        <input type="email" name="correo" placeholder="Correo electrónico" required>
+
+        <textarea name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+
+    </form>
+
+    <p id="respuesta"></p>
+
+</section>
+
+
+
+<footer id="footer">
+
+    <p>© 2026 Rectoría San José - Diriamba</p>
+    <p>Facebook Iglesia San José</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+<div id="modalSacramento" class="modal">
+
+    <div class="modal-box">
+
+        <div class="modal-etiqueta">
+            ✓ Sacramento seleccionado
+        </div>
+
+        <h2 id="tituloModal"></h2>
+
+        <div id="contenidoModal"></div>
+
+        <button onclick="cerrarModal()">
+            Cerrar
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
